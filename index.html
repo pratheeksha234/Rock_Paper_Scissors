@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ultimate Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+    <h1 class="title">🎮 Ultimate Rock Paper Scissors</h1>
+
+    <!-- Controls -->
+    <div class="controls">
+        <div>
+            <label>Difficulty:</label>
+            <select id="difficulty">
+                <option value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="hard">Hard</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Match Type:</label>
+            <select id="matchType">
+                <option value="3">Best of 3</option>
+                <option value="5">Best of 5</option>
+                <option value="7">Best of 7</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Scoreboard -->
+    <div class="score-board">
+        <div class="score-card">
+            <h2 id="playerScore">0</h2>
+            <p>You</p>
+        </div>
+        <div class="score-card">
+            <h2 id="computerScore">0</h2>
+            <p>Computer</p>
+        </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+        <p id="winPercentage">Win Rate: 0%</p>
+    </div>
+
+    <!-- Choices -->
+    <div class="choices">
+        <button class="choice" data-choice="rock">✊</button>
+        <button class="choice" data-choice="paper">✋</button>
+        <button class="choice" data-choice="scissors">✌</button>
+    </div>
+
+    <!-- Result -->
+    <div class="result-box">
+        <p id="playerChoice"></p>
+        <p id="computerChoice"></p>
+        <h2 id="winner"></h2>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
